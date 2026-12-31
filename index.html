@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Damien Jacquet — Ingénieur plateforme IA</title>
+  <meta
+    name="description"
+    content="Damien Jacquet, Ingénieur plateforme IA chez OUTSCALE. Infrastructures GPU Nvidia sous Kubernetes, inférence LLM et observabilité haute volumétrie."
+  />
+  <meta name="theme-color" content="#f3f2ec" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#111210" media="(prefers-color-scheme: dark)" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://galm.one/" />
+  <meta property="og:title" content="Damien Jacquet — Ingénieur plateforme IA" />
+  <meta
+    property="og:description"
+    content="Infrastructures IA à grande échelle, clusters GPU Nvidia sous Kubernetes, inférence LLM et observabilité."
+  />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://galm.one/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="sheet">
+    <!-- Bandeau supérieur -->
+    <header class="meta-bar" aria-label="En-tête">
+      <div class="meta-item">
+        <span class="meta-val">INGÉNIEUR PLATEFORME IA</span>
+      </div>
+      <div class="meta-item meta-base">
+        <span class="meta-key">CLOUD · GPU · DEVOPS</span>
+      </div>
+      <div class="meta-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Basculer entre le mode jour et le mode nuit"
+          title="Mode jour / nuit"
+        >
+          <span class="theme-label-light">NUIT</span>
+          <span class="theme-label-dark">JOUR</span>
+        </button>
+        <span class="signal-dot" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <!-- Grille technique supérieure -->
+    <div class="draft-band draft-band-top" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Compartiment principal -->
+    <main class="main-frame">
+      <section class="identity-cell" aria-labelledby="name">
+        <div class="identity-top">
+          <h1 id="name">Damien Jacquet</h1>
+          <p class="bio">
+            Je construis et j'opère des infrastructures IA à grande échelle — clusters GPU Nvidia sous Kubernetes, inférence LLM et observabilité haute volumétrie chez <strong>OUTSCALE</strong>.
+          </p>
+        </div>
+      </section>
+
+      <aside class="actions-cell" aria-label="Contact">
+        <div class="action-box">
+          <span class="action-label">CONTACT</span>
+          <a
+            class="btn btn-solid"
+            href="https://linkedin.com/in/damien-jacquet/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>LINKEDIN</span>
+            <span class="btn-glyph" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Grille technique inférieure (type carte aéronautique / fiche technique) -->
+    <div class="draft-band draft-band-bottom" aria-hidden="true">
+      <div class="draft-row">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="draft-row">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="draft-row">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <!-- Bandeau spécifications & localisation -->
+    <footer class="spec-bar" aria-label="Domaines d'intervention et localisation">
+      <div class="spec-cell">
+        <span class="spec-idx">01</span>
+        <div class="spec-body">
+          <span class="spec-title">ARCHITECTURE</span>
+          <span class="spec-detail">Plateformes IA &amp; GPU</span>
+        </div>
+      </div>
+
+      <div class="spec-cell">
+        <span class="spec-idx">02</span>
+        <div class="spec-body">
+          <span class="spec-title">AUTOMATISATION</span>
+          <span class="spec-detail">IaC, CI/CD &amp; sécurité Cloud</span>
+        </div>
+      </div>
+
+      <div class="spec-cell">
+        <span class="spec-idx">03</span>
+        <div class="spec-body">
+          <span class="spec-title">FIABILITÉ</span>
+          <span class="spec-detail">Observabilité &amp; production</span>
+        </div>
+      </div>
+
+      <div class="spec-cell spec-cell-loc">
+        <span class="spec-idx spec-code">LFPV</span>
+        <div class="spec-body">
+          <span class="spec-title">VÉLIZY, FR</span>
+          <span class="spec-detail">48.78°N · 2.19°E</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
